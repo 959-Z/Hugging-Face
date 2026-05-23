@@ -1,0 +1,12 @@
+{
+  "model_type": "SentimentBiLSTM",
+  "embedding_dim": 50,
+  "hidden_dim": 64,
+  "num_layers": 1,
+  "dropout": 0.4,
+  "max_len": 256,
+  "batch_size": 32,
+  "learning_rate": 0.001,
+  "epochs": 10,
+  "embedding_source": "tiny_glove.json"
+}
