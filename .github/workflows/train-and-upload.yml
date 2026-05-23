@@ -34,7 +34,7 @@ jobs:
           from huggingface_hub import HfApi
 
           token = os.environ["HF_TOKEN"]
-          repo_id = "959-Z/imdb-sentiment-bilstm"
+          repo_id = "959Z/imdb-sentiment-bilstm"
           api = HfApi()
 
           api.create_repo(repo_id, token=token, exist_ok=True)
